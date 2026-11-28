@@ -22,7 +22,6 @@
   <meta property="og:description" content="Available in Kindle, Paperback, Hardcover, and Audiobook. Choose the format that works best for you.">
   <meta property="og:url" content="https://authorgeraldlynn.com/buy/">
   <meta property="og:site_name" content="Gerald Lynn, C.M.R.">
-  <!-- TODO: Replace with actual OG image once Gerald provides one -->
   <meta property="og:image" content="https://authorgeraldlynn.com/assets/images/book-cover-front-800w.jpg">
   <meta property="og:image:width" content="800">
   <meta property="og:image:height" content="1200">
@@ -32,7 +31,6 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Buy the Book | Surviving the U.S. Healthcare System">
   <meta name="twitter:description" content="Available in Kindle, Paperback, Hardcover, and Audiobook.">
-  <!-- TODO: Replace with actual Twitter image -->
   <meta name="twitter:image" content="https://authorgeraldlynn.com/assets/images/book-cover-front-800w.jpg">
 
   <!-- Favicon -->
@@ -179,25 +177,16 @@
             <div class="img-frame img-frame--right">
               <div class="img-frame__accent"></div>
               <div class="img-frame__image" style="border: 4px solid var(--white); border-radius: var(--radius-lg);">
-                <picture>
-                  <source
-                        srcset="../assets/images/book-cover-front-400w.webp 400w,
-                          ../assets/images/book-cover-front-800w.webp 800w"
-                    sizes="(max-width: 600px) 280px, 400px"
-                    type="image/webp"
-                  >
-                  <img
-                        src="../assets/images/book-cover-front-800w.jpg"
-                        srcset="../assets/images/book-cover-front-400w.jpg 400w,
-                          ../assets/images/book-cover-front-800w.jpg 800w"
-                    sizes="(max-width: 600px) 280px, 400px"
-                    alt="Front cover of Surviving the U.S. Healthcare System"
-                    width="800"
-                    height="1200"
-                    class="book-cover"
-                    fetchpriority="high"
-                  >
-                </picture>
+                <!-- FIXED: Simplified image tag to ensure loading -->
+                <img
+                  src="../assets/images/book-cover-front-800w.jpg"
+                  alt="Front cover of Surviving the U.S. Healthcare System"
+                  width="800"
+                  height="1200"
+                  class="book-cover"
+                  fetchpriority="high"
+                  style="width: 100%; height: auto; display: block;"
+                >
               </div>
             </div>
           </div>
@@ -263,8 +252,8 @@
             <h3 class="format-card__title">Hardcover</h3>
             <p class="format-card__desc">Durable edition. Perfect for your permanent home library.</p>
             <p class="format-card__meta">172 pages</p>
-            <!-- TODO(GERALD): Hardcover link pending -->
-            <a href="#" class="btn btn--outline btn--sm" data-config="hardcoverUrl" style="width: 100%;">Buy Hardcover</a>
+            <!-- FIXED: Hardcover link added -->
+            <a href="https://www.amazon.com/dp/B0FLMT1VHN" class="btn btn--outline btn--sm" target="_blank" rel="noopener noreferrer" style="width: 100%;">Buy Hardcover</a>
           </div>
 
           <!-- Barnes & Noble -->
@@ -448,7 +437,6 @@
               <p class="text-sm" style="color: var(--text-on-navy); margin-bottom: var(--sp-lg);">
                 Sample audio will be available soon. In the meantime, you can listen to a sample directly on Audible.
               </p>
-              <!-- [AUDIO SAMPLE PENDING FROM GERALD] -->
               <a href="https://www.audible.com/pd/Surviving-the-US-Healthcare-System-Audiobook/B0GWP8TRR7" class="btn btn--gold" style="width: 100%;" target="_blank" rel="noopener noreferrer">
                 Listen on Audible
               </a>
@@ -506,10 +494,8 @@
             <div class="img-frame">
               <div class="img-frame__accent"></div>
               <div class="img-frame__image">
-                <picture>
-                  <source srcset="../assets/images/book-cover-front-400w.webp" type="image/webp">
-                  <img src="../assets/images/book-cover-front-400w.jpg" alt="Book cover" loading="lazy" width="400" height="600" style="object-fit: cover;">
-                </picture>
+                <!-- FIXED: Simplified image tag here as well -->
+                <img src="../assets/images/book-cover-front-400w.jpg" alt="Book cover" loading="lazy" width="400" height="600" style="object-fit: cover; width: 100%; height: auto;">
               </div>
             </div>
           </div>
@@ -742,7 +728,8 @@
             <a href="https://www.amazon.com/dp/B0FXDBZVSS" target="_blank" rel="noopener noreferrer" class="footer-buy-link">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg> Paperback
             </a>
-            <a href="#" data-config="hardcoverUrl" class="footer-buy-link">
+            <!-- FIXED: Hardcover Link -->
+            <a href="https://www.amazon.com/dp/B0FLMT1VHN" class="footer-buy-link" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><line x1="9" y1="6" x2="17" y2="6"/></svg> Hardcover
             </a>
             <a href="https://www.barnesandnoble.com/w/surviving-the-us-healthcare-system-gerald-lynn-c-m-r/1148602416?ean=9798349539831" target="_blank" rel="noopener noreferrer" class="footer-buy-link">

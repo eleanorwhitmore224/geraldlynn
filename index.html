@@ -180,8 +180,8 @@
         </ul>
       </nav>
 
-      <!-- Buy CTA (always visible in header) -->
-      <a href="https://www.amazon.com/dp/B0FXCZVW2J" class="btn btn--gold btn--sm header__cta" data-config="kindleUrl">
+      <!-- Buy CTA (FIXED: Hardcoded link) -->
+      <a href="https://www.amazon.com/dp/B0FXCZVW2J" class="btn btn--gold btn--sm header__cta">
         Buy on Amazon
       </a>
 
@@ -326,9 +326,9 @@
             By <strong>Gerald Lynn, C.M.R.</strong>
           </p>
 
-          <!-- Hero CTAs -->
+          <!-- Hero CTAs (FIXED: Hardcoded link) -->
           <div class="btn-group hero__actions">
-            <a href="https://www.amazon.com/dp/B0FXCZVW2J" class="btn btn--gold btn--lg btn-magnetic" data-config="kindleUrl">
+            <a href="https://www.amazon.com/dp/B0FXCZVW2J" class="btn btn--gold btn--lg btn-magnetic">
               Get the Kindle Edition
             </a>
             <a href="about/" class="btn btn--outline-on-dark btn--lg">
@@ -855,6 +855,7 @@
             </div>
             <h3 class="format-card__title">Hardcover</h3>
             <p class="format-card__desc">Durable edition for your permanent library.</p>
+            <!-- FIXED: Hardcoded URL -->
             <a href="https://www.amazon.com/dp/B0FLMT1VHN" class="btn btn--outline btn--sm" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
           </div>
 
@@ -873,48 +874,86 @@
     </section>
 
     <!-- ==============================================================
-         SECTION 12: PODCASTS
+         SECTION 12: PODCASTS & MEDIA
          ============================================================== -->
-    <section class="section section--cream" aria-labelledby="podcast-heading">
+    <section class="section section--cream" id="in-the-media" aria-labelledby="media-heading">
       <div class="container">
-        
-        <div class="section__header reveal">
-          <div class="tab-heading tab-heading--navy">
-            <h2 id="podcast-heading" class="section__title">Hear Gerald Speak</h2>
+
+        <div class="section__header reveal text-center">
+          <div class="tab-heading tab-heading--navy" style="justify-content: center;">
+            <h2 id="media-heading" class="section__title">Hear Gerald Speak</h2>
           </div>
-          <p class="section__subtitle">Listen to Gerald discuss the book and his journey on Close Up Radio.</p>
+          <p class="section__subtitle">
+            Listen to Gerald discuss the book and his journey on these podcasts and radio shows.
+          </p>
         </div>
 
-        <div class="grid-2" data-stagger-children>
-          
-          <!-- Podcast 1 -->
-          <div class="podcast-card reveal" data-stagger="0">
-            <div class="podcast-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+        <div class="grid-2" style="margin-top: var(--sp-2xl); gap: var(--sp-xl);">
+
+          <!-- This Week in America -->
+          <div class="panel panel--shadow reveal reveal-up">
+            <h3 class="h4" style="margin-bottom: var(--sp-xs);">This Week in America</h3>
+            <p class="text-sm text-secondary" style="margin-bottom: var(--sp-md);">Host: Ric Bratton | Date: October 29, 2026</p>
+            <div class="video-wrap" style="margin-bottom: var(--sp-md);">
+              <iframe src="https://www.youtube-nocookie.com/embed/tSBadP4rgUc"
+                title="This Week in America, Ric Bratton, October 29, 2026" loading="lazy" allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </div>
-            <div class="podcast-card__body">
-              <h3 class="podcast-card__title">Close Up Radio: Part 1</h3>
-              <p class="podcast-card__meta">Spotlights Author and Healthcare System Expert Gerald Lynn</p>
-              <a href="https://podcasts.apple.com/us/podcast/part-1-close-up-radio-spotlights-author-and/id1785721253?i=1000750425249" class="podcast-card__link" target="_blank" rel="noopener noreferrer">
-                Listen on Apple Podcasts
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 14px; height: 14px;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
+            <a href="https://podcasts.apple.com/us/podcast/this-week-in-america-with-ric-bratton/id1241165498" target="_blank" rel="noopener noreferrer" class="arrow-link" style="display: inline-flex; align-items: center; gap: 4px; font-weight: 600;">
+              Listen on Apple Podcasts / Spotify
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 14px; height: 14px;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+
+          <!-- B2B Sept 13 -->
+          <div class="panel panel--shadow reveal reveal-up">
+            <h3 class="h4" style="margin-bottom: var(--sp-xs);">Business-to-Business Radio</h3>
+            <p class="text-sm text-secondary" style="margin-bottom: var(--sp-md);">Host: Rex Parry (960 AM, The Patriot) | Date: September 13, 2025</p>
+            <div class="video-wrap">
+              <iframe src="https://www.youtube-nocookie.com/embed/hD0dhUhLACM"
+                title="Business-to-Business Radio, Rex Parry, September 13, 2025" loading="lazy" allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </div>
           </div>
 
-          <!-- Podcast 2 -->
-          <div class="podcast-card reveal" data-stagger="1">
-            <div class="podcast-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+          <!-- B2B Sept 20 -->
+          <div class="panel panel--shadow reveal reveal-up">
+            <h3 class="h4" style="margin-bottom: var(--sp-xs);">Business-to-Business Radio</h3>
+            <p class="text-sm text-secondary" style="margin-bottom: var(--sp-md);">Host: Rex Parry (960 AM, The Patriot) | Date: September 20, 2025</p>
+            <div class="video-wrap">
+              <iframe src="https://www.youtube-nocookie.com/embed/fqbeadGVjq4"
+                title="Business-to-Business Radio, Rex Parry, September 20, 2025" loading="lazy" allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </div>
-            <div class="podcast-card__body">
-              <h3 class="podcast-card__title">Close Up Radio: Part 2</h3>
-              <p class="podcast-card__meta">Welcomes Back Author and Healthcare System Expert Gerald Lynn</p>
-              <a href="https://podcasts.apple.com/us/podcast/part-2-close-up-radio-welcomes-back-author-and/id1785721253?i=1000751740658" class="podcast-card__link" target="_blank" rel="noopener noreferrer">
-                Listen on Apple Podcasts
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 14px; height: 14px;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
+          </div>
+
+          <!-- B2B Oct 11 -->
+          <div class="panel panel--shadow reveal reveal-up">
+            <h3 class="h4" style="margin-bottom: var(--sp-xs);">Business-to-Business Radio</h3>
+            <p class="text-sm text-secondary" style="margin-bottom: var(--sp-md);">Host: Rex Parry (960 AM, The Patriot) | Date: October 11, 2025</p>
+            <div class="video-wrap">
+              <iframe src="https://www.youtube-nocookie.com/embed/_g83gINOXDk"
+                title="Business-to-Business Radio, Rex Parry, October 11, 2025" loading="lazy" allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </div>
+          </div>
+
+          <!-- Close Up Radio Part 1 -->
+          <div class="panel panel--shadow reveal reveal-up">
+            <h3 class="h4" style="margin-bottom: var(--sp-xs);">Close Up Radio: Part 1</h3>
+            <p class="text-sm text-secondary" style="margin-bottom: var(--sp-md);">Spotlights Author and Healthcare System Expert Gerald Lynn</p>
+            <a href="https://podcasts.apple.com/us/podcast/part-1-close-up-radio-spotlights-author-and/id1785721253?i=1000750425249" class="btn btn--outline btn--sm" target="_blank" rel="noopener noreferrer">
+              Listen on Apple Podcasts
+            </a>
+          </div>
+
+          <!-- Close Up Radio Part 2 -->
+          <div class="panel panel--shadow reveal reveal-up">
+            <h3 class="h4" style="margin-bottom: var(--sp-xs);">Close Up Radio: Part 2</h3>
+            <p class="text-sm text-secondary" style="margin-bottom: var(--sp-md);">Welcomes Back Author and Healthcare System Expert Gerald Lynn</p>
+            <a href="https://podcasts.apple.com/us/podcast/part-2-close-up-radio-welcomes-back-author-and/id1785721253?i=1000751740658" class="btn btn--outline btn--sm" target="_blank" rel="noopener noreferrer">
+              Listen on Apple Podcasts
+            </a>
           </div>
 
         </div>
@@ -1156,6 +1195,7 @@
             <a href="https://www.amazon.com/dp/B0FXDBZVSS" target="_blank" rel="noopener noreferrer" class="footer-buy-link">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg> Paperback
             </a>
+            <!-- FIXED: Hardcoded URL -->
             <a href="https://www.amazon.com/dp/B0FLMT1VHN" class="footer-buy-link" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><line x1="9" y1="6" x2="17" y2="6"/></svg> Hardcover
             </a>
